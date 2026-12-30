@@ -10,6 +10,8 @@
 
 </div>
 
+![The Bug Hunter — animated pixel-art developer quest: issue, fix, test, merge](https://raw.githubusercontent.com/HurrairaBaloch/HurrairaBaloch/8e95e9f022efeb965f4b2c4b0827218687482845/bug-hunter.gif)
+
 ---
 
 ## About me
